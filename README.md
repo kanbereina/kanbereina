@@ -21,7 +21,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-359%20hrs%2020%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-245.94%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-246.00%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -29,42 +29,41 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   9 hrs 40 mins       ██████████░░░░░░░░░░░░░░░   38.07 % 
-Markdown                 3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
-TOML                     3 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
-Vue                      1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-Other                    1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+Python                   7 hrs 46 mins       ██████████░░░░░░░░░░░░░░░   38.14 % 
+TOML                     2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
+Markdown                 1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+Other                    1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+Bash                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
 
 🔥 Editors: 
-Claude Code              22 hrs 14 mins      ██████████████████████░░░   87.56 % 
-PyCharm                  2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-WebStorm                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
-CLion                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Claude Code              17 hrs 44 mins      ██████████████████████░░░   86.99 % 
+PyCharm                  2 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
+CLion                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 💻 Operating System: 
-Windows                  25 hrs 24 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 26 mins (92.26%)
+⏱ AI Coding Time: 18 hrs 36 mins (91.23%)
 
-✍️ 34,875 lines written by AI, 207 lines written by hand (99.41% AI-written)
+✍️ 23,084 lines written by AI, 206 lines written by hand (99.12% AI-written)
 
-🔤 26,123,894 Input Tokens, 1,055,003 Output Tokens
+🔤 22,864,564 Input Tokens, 857,629 Output Tokens
 
-💵 $122.83 Estimated AI Cost This Week
+💵 $103.01 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 196 AI Prompts
+🧠 10 AI Sessions, 149 AI Prompts
 
-Gemini                   37,749 lines        █████████████████████████   100.00 % 
+Gemini                   25,343 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.41% of written lines came from AI
-📄 Detailed Prompter — average 1,155 characters per prompt
-🔁 Iterative Prompter — average 20 prompts per session
-🚀 High AI Trust — 0.55% of changed lines were hand-edited
+🤖 AI-Driven — 99.12% of written lines came from AI
+📄 Detailed Prompter — average 679 characters per prompt
+🔁 Iterative Prompter — average 15 prompts per session
+🚀 High AI Trust — 0.79% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -79,5 +78,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-11-28 07:02:45 UTC
+ Last Updated on 2026-11-29 06:34:08 UTC
 <!--END_SECTION:waka-->
