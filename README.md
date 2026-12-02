@@ -17,11 +17,11 @@
 ##
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-959%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-961%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-372%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-375%20hrs-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-245.89%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-245.94%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -29,54 +29,54 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   9 hrs 47 mins       ███████████░░░░░░░░░░░░░░   44.33 % 
-TOML                     5 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   23.75 % 
-Bash                     1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
-Docker                   58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
-YAML                     52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+Python                   8 hrs 35 mins       ███████████░░░░░░░░░░░░░░   44.61 % 
+TOML                     4 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   23.24 % 
+Bash                     2 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
+YAML                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+Docker                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
 
 🔥 Editors: 
-Claude Code              18 hrs 49 mins      █████████████████████░░░░   85.25 % 
-PyCharm                  3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
-CLion                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Claude Code              16 hrs 57 mins      ██████████████████████░░░   88.11 % 
+PyCharm                  2 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
 
 💻 Operating System: 
-Windows                  22 hrs 4 mins       █████████████████████████   100.00 % 
+Windows                  19 hrs 14 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 46 mins (89.52%)
+⏱ AI Coding Time: 17 hrs 56 mins (93.19%)
 
-✍️ 16,765 lines written by AI, 211 lines written by hand (98.76% AI-written)
+✍️ 14,878 lines written by AI, 12 lines written by hand (99.92% AI-written)
 
-🔤 14,407,197 Input Tokens, 822,150 Output Tokens
+🔤 11,619,022 Input Tokens, 721,760 Output Tokens
 
-💵 $65.73 Estimated AI Cost This Week
+💵 $38.47 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 158 AI Prompts
+🧠 12 AI Sessions, 143 AI Prompts
 
-Gemini                   16,045 lines        █████████████████████████   100.00 % 
+Gemini                   8,808 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.76% of written lines came from AI
-📄 Detailed Prompter — average 774 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 1.12% of changed lines were hand-edited
+🤖 AI-Driven — 99.92% of written lines came from AI
+📄 Detailed Prompter — average 704 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🚀 High AI Trust — 0.15% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   25 repos            ████████████████████░░░░░   80.65 % 
-HTML                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
-C                        1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+Python                   25 repos            ████████████████████░░░░░   78.12 % 
+HTML                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+C                        1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 ```
 
 
 
 
- Last Updated on 2026-12-01 15:10:52 UTC
+ Last Updated on 2026-12-02 20:53:32 UTC
 <!--END_SECTION:waka-->
