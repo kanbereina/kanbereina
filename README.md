@@ -29,40 +29,40 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   8 hrs 28 mins       ███████████░░░░░░░░░░░░░░   42.42 % 
-TOML                     4 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   23.44 % 
-Bash                     1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
-Docker                   1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
-Other                    1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
+Python                   3 hrs 26 mins       ███████████░░░░░░░░░░░░░░   44.36 % 
+TOML                     1 hr 16 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+Other                    1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+Docker                   28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+Bash                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 7 mins       █████████████████████░░░░   85.76 % 
-PyCharm                  2 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
+Claude Code              6 hrs 4 mins        ████████████████████░░░░░   78.51 % 
+PyCharm                  1 hr 39 mins        █████░░░░░░░░░░░░░░░░░░░░   21.49 % 
 
 💻 Operating System: 
-Windows                  19 hrs 57 mins      █████████████████████████   100.00 % 
+Windows                  7 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 54 mins (94.7%)
+⏱ AI Coding Time: 7 hrs 20 mins (94.76%)
 
-✍️ 14,749 lines written by AI, 29 lines written by hand (99.8% AI-written)
+✍️ 9,458 lines written by AI, 24 lines written by hand (99.75% AI-written)
 
-🔤 11,573,159 Input Tokens, 705,860 Output Tokens
+🔤 3,645,400 Input Tokens, 302,675 Output Tokens
 
-💵 $36.20 Estimated AI Cost This Week
+💵 $15.08 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 139 AI Prompts
+🧠 9 AI Sessions, 54 AI Prompts
 
-Gemini                   8,601 lines         █████████████████████████   100.00 % 
+Gemini                   6,174 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.8% of written lines came from AI
-📄 Detailed Prompter — average 748 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 0.41% of changed lines were hand-edited
+🤖 AI-Driven — 99.75% of written lines came from AI
+📄 Detailed Prompter — average 505 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.49% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -78,5 +78,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-06 06:42:12 UTC
+ Last Updated on 2026-12-07 07:12:15 UTC
 <!--END_SECTION:waka-->
