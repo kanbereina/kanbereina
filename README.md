@@ -21,7 +21,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-384%20hrs%2035%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-246.00%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-246.06%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -29,40 +29,19 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   38 mins             ████████████████░░░░░░░░░   62.91 % 
-YAML                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-Docker                   5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
-TOML                     3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
-Bash                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              55 mins             ███████████████████████░░   91.35 % 
-PyCharm                  5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  1 hr                █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 mins (97.57%)
-
-✍️ 2,699 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 1,026,950 Input Tokens, 51,597 Output Tokens
-
-💵 $5.00 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 11 AI Prompts
-
-Gemini                   2,776 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 68 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -78,5 +57,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-09 10:32:08 UTC
+ Last Updated on 2026-12-10 13:50:28 UTC
 <!--END_SECTION:waka-->
