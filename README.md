@@ -17,11 +17,11 @@
 ##
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-966%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-967%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-387%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-388%20hrs%2026%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-246.06%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-246.11%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -66,15 +66,15 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   25 repos            ████████████████████░░░░░   78.12 % 
-HTML                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
-PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
-C                        1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+Python                   26 repos            ████████████████████░░░░░   78.79 % 
+HTML                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
+TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+C                        1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
 
 
 
- Last Updated on 2026-12-15 19:01:23 UTC
+ Last Updated on 2026-12-16 11:27:05 UTC
 <!--END_SECTION:waka-->
