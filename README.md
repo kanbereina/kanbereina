@@ -17,11 +17,11 @@
 ##
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-967%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-968%20hrs%205%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-389%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-390%20hrs%2040%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.69%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.80%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -29,23 +29,23 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    6 hrs 35 mins       ████████████████████░░░░░   80.16 % 
-Python                   1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
-TOML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Other                    6 hrs 5 mins        ████████████████████░░░░░   78.87 % 
+Python                   1 hr 24 mins        █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
+TOML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 🔥 Editors: 
-PyCharm                  8 hrs 13 mins       █████████████████████████   100.00 % 
+PyCharm                  7 hrs 43 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  8 hrs 13 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 43 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 6 mins (98.65%)
+⏱ AI Coding Time: 7 hrs 36 mins (98.56%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -53,7 +53,7 @@ Windows                  8 hrs 13 mins       ███████████�
 
 💵 $0.03 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 54 AI Prompts
+🧠 8 AI Sessions, 50 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
@@ -77,5 +77,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-18 04:41:41 UTC
+ Last Updated on 2026-12-19 04:33:43 UTC
 <!--END_SECTION:waka-->
