@@ -29,23 +29,23 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    6 hrs 5 mins        ████████████████████░░░░░   78.87 % 
-Python                   1 hr 24 mins        █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
-TOML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+Other                    3 hrs 39 mins       █████████████████░░░░░░░░   69.11 % 
+Python                   1 hr 24 mins        ███████░░░░░░░░░░░░░░░░░░   26.74 % 
+TOML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🔥 Editors: 
-PyCharm                  7 hrs 43 mins       █████████████████████████   100.00 % 
+PyCharm                  5 hrs 16 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  7 hrs 43 mins       █████████████████████████   100.00 % 
+Windows                  5 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 36 mins (98.56%)
+⏱ AI Coding Time: 5 hrs 10 mins (97.9%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -53,14 +53,14 @@ Windows                  7 hrs 43 mins       ███████████�
 
 💵 $0.03 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 50 AI Prompts
+🧠 6 AI Sessions, 41 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 17 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 19 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -77,5 +77,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-19 04:33:43 UTC
+ Last Updated on 2026-12-20 04:20:41 UTC
 <!--END_SECTION:waka-->
