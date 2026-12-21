@@ -21,7 +21,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-390%20hrs%2040%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.80%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.69%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -29,23 +29,23 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 hrs 39 mins       █████████████████░░░░░░░░   69.11 % 
-Python                   1 hr 24 mins        ███████░░░░░░░░░░░░░░░░░░   26.74 % 
-TOML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Python                   1 hr 24 mins        ██████████████░░░░░░░░░░░   54.55 % 
+Other                    57 mins             █████████░░░░░░░░░░░░░░░░   36.98 % 
+TOML                     10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
 
 🔥 Editors: 
-PyCharm                  5 hrs 16 mins       █████████████████████████   100.00 % 
+PyCharm                  2 hrs 35 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  5 hrs 16 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 35 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 10 mins (97.9%)
+⏱ AI Coding Time: 2 hrs 28 mins (95.71%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -53,14 +53,14 @@ Windows                  5 hrs 16 mins       ███████████�
 
 💵 $0.03 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 41 AI Prompts
+🧠 5 AI Sessions, 29 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 19 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 23 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -77,5 +77,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-20 04:20:41 UTC
+ Last Updated on 2026-12-21 04:49:06 UTC
 <!--END_SECTION:waka-->
