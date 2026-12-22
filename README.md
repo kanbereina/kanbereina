@@ -21,7 +21,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-390%20hrs%2040%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.69%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.80%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -29,39 +29,41 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   1 hr 24 mins        ██████████████░░░░░░░░░░░   54.55 % 
-Other                    57 mins             █████████░░░░░░░░░░░░░░░░   36.98 % 
-TOML                     10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+Other                    30 hrs 48 mins      █████████████████████████   98.75 % 
+Python                   22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-PyCharm                  2 hrs 35 mins       █████████████████████████   100.00 % 
+Antigravity Desktop      23 hrs 2 mins       ██████████████████░░░░░░░   73.87 % 
+PyCharm                  6 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
+Antigravity              1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.10 % 
 
 💻 Operating System: 
-Windows                  2 hrs 35 mins       █████████████████████████   100.00 % 
+Windows                  31 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 28 mins (95.71%)
+⏱ AI Coding Time: 31 hrs 11 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 2,527 Input Tokens, 1,180 Output Tokens
+🔤 56,411 Input Tokens, 3,712 Output Tokens
 
-💵 $0.03 Estimated AI Cost This Week
+💵 $0.22 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 29 AI Prompts
+🧠 15 AI Sessions, 144 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 23 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+📝 Concise Prompter — average 84 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -77,5 +79,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-21 04:49:06 UTC
+ Last Updated on 2026-12-22 06:02:25 UTC
 <!--END_SECTION:waka-->
