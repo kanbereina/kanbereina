@@ -19,9 +19,9 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-968%20hrs%205%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-421%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-424%20hrs%2012%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.75%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.80%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -29,35 +29,35 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    33 hrs 29 mins      █████████████████████████   100.00 % 
+Other                    26 hrs 43 mins      █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Antigravity Desktop      32 hrs 43 mins      ████████████████████████░   97.70 % 
-Antigravity              46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+Antigravity Desktop      25 hrs 57 mins      ████████████████████████░   97.12 % 
+Antigravity              46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
 
 💻 Operating System: 
-Windows                  33 hrs 29 mins      █████████████████████████   100.00 % 
+Windows                  26 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 hrs 29 mins (100.0%)
+⏱ AI Coding Time: 26 hrs 43 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 77,692 Input Tokens, 3,089 Output Tokens
+🔤 74,801 Input Tokens, 2,774 Output Tokens
 
-💵 $0.27 Estimated AI Cost This Week
+💵 $0.26 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 359 AI Prompts
+🧠 22 AI Sessions, 318 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
 📝 Concise Prompter — average 34 characters per prompt
-🔁 Iterative Prompter — average 15 prompts per session
+🔁 Iterative Prompter — average 14 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -73,5 +73,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-28 05:32:04 UTC
+ Last Updated on 2026-12-29 06:34:04 UTC
 <!--END_SECTION:waka-->
