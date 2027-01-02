@@ -19,7 +19,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-968%20hrs%205%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-426%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-430%20hrs%202%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.86%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -29,35 +29,35 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    22 hrs 24 mins      █████████████████████████   100.00 % 
+Other                    21 hrs 1 min        █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Antigravity Desktop      21 hrs 44 mins      ████████████████████████░   97.03 % 
-Antigravity              39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
+Antigravity Desktop      20 hrs 49 mins      █████████████████████████   99.05 % 
+Antigravity              11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 
 💻 Operating System: 
-Windows                  22 hrs 24 mins      █████████████████████████   100.00 % 
+Windows                  21 hrs 1 min        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 24 mins (100.0%)
+⏱ AI Coding Time: 21 hrs 1 min (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 91,879 Input Tokens, 3,152 Output Tokens
+🔤 53,618 Input Tokens, 1,496 Output Tokens
 
-💵 $0.32 Estimated AI Cost This Week
+💵 $0.18 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 280 AI Prompts
+🧠 14 AI Sessions, 327 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 93 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
+📝 Concise Prompter — average 113 characters per prompt
+🔁 Iterative Prompter — average 23 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -73,5 +73,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2027-01-01 06:00:18 UTC
+ Last Updated on 2027-01-02 05:30:15 UTC
 <!--END_SECTION:waka-->
